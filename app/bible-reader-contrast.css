@@ -85,18 +85,6 @@
   }
 }
 
-/* Versículo que sigue el audio bíblico */
-.audioActiveVerse {
-  border-radius: 14px;
-  outline: 2px solid currentColor;
-  outline-offset: 4px;
-  scroll-margin-block: 35vh;
-  transition: background-color .25s ease, outline-color .25s ease, transform .25s ease;
-}
-.audioActiveVerse > p {
-  font-weight: 700;
-}
-
 /* Protección de visibilidad del texto bíblico durante el refactor CSS.
    Afecta únicamente al contenido de los versículos, no al audio. */
 .readerShell .scriptureText,
